@@ -1,0 +1,30 @@
+{
+  "compiler": "plc_compiler",
+  "timestamp": "2026-08-01T04:03:20Z",
+  "success": true,
+  "source": "security_test.dsl",
+  "output": "security_test.st",
+  "source_sha256": "567465f0e1b556623bdf37958a483aaed75bbfd9228b3110fa40765ad80d761a",
+  "output_sha256": "042e0be12c227eb8a7660fef1e3a6afa7df024c57224724d89a5dfcf35f0979d",
+  "target": 1,
+  "format": 0,
+  "cpu_arch": "x86_64",
+  "hardening_level": 0,
+  "deterministic_output": false,
+  "symbols": 2,
+  "ast_nodes": 7,
+  "safety_sil": -1,
+  "quality_score": -1,
+  "hardening_controls": [
+    "source_sha256", "output_sha256", "expected_source_hash_gate",
+    "constant_time_hash_compare", "bounded_source_read", "binary_source_reject",
+    "bounded_tokens", "bounded_ast_nodes", "bounded_symbols",
+    "safe_numeric_parse", "path_control_character_reject", "sandbox_path_mode",
+    "parent_traversal_reject", "absolute_path_reject", "symlink_output_reject",
+    "atomic_temp_write", "overwrite_refusal", "write_error_checking",
+    "deterministic_timestamps", "cpu_profile_manifest", "strict_warning_gate",
+    "safety_critical_gate", "minimum_sil_gate", "required_estop_gate",
+    "required_else_gate", "diagnostics_quality_score", "iec61508_safety_report",
+    "resource_limit_manifest", "vendor_target_manifest", "machine_readable_json"
+  ]
+}

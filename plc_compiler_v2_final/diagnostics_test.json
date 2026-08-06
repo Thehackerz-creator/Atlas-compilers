@@ -1,0 +1,27 @@
+{
+  "quality_score": 95,
+  "metrics": {
+    "source_lines": 10,
+    "total_nodes": 27,
+    "cyclomatic_complexity": 7,
+    "max_nesting_depth": 3,
+    "if_count": 3,
+    "while_count": 1,
+    "case_count": 1,
+    "function_block_count": 0,
+    "state_machine_count": 0,
+    "assert_count": 0,
+    "total_symbols": 8,
+    "input_symbols": 4,
+    "output_symbols": 4,
+    "timer_symbols": 0,
+    "unused_symbols": 0
+  },
+  "summary": { "errors": 0, "warnings": 0, "info": 1, "hints": 3 },
+  "issues": [
+    { "severity": "HINT", "category": "magic_number", "line": 1, "message": "Numeric literal 80 appears at line 1", "suggestion": "Consider naming important thresholds in project docs" },
+    { "severity": "HINT", "category": "magic_number", "line": 2, "message": "Numeric literal 80 appears at line 2", "suggestion": "Consider naming important thresholds in project docs" },
+    { "severity": "HINT", "category": "magic_number", "line": 4, "message": "Numeric literal 10 appears at line 4", "suggestion": "Consider naming important thresholds in project docs" },
+    { "severity": "INFO", "category": "duplicate", "line": 2, "message": "IF at line 2 duplicates the condition from line 1", "suggestion": "Merge duplicate rules or document the intended priority" }
+  ]
+}

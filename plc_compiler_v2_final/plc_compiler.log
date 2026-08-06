@@ -1,0 +1,72 @@
+
+--- ATLAS LOG SESSION START: 1778293937 ---
+[02:32:17] [INFO ] === Compilation Start (v2.0) ===
+[02:32:17] [INFO ] Source : /tmp/annotation_test.dsl
+[02:32:17] [INFO ] Output : /tmp/out.st
+[02:32:17] [INFO ] CPU    : x86_64 (64-bit, little-endian)
+[02:32:17] [INFO ] Hardening level: 0
+[02:32:17] [INFO ] Lexer: starting tokenization (619 bytes)
+[02:32:17] [INFO ] Lexer: produced 78 tokens
+[02:32:17] [INFO ] Parser: building AST
+[02:32:17] [INFO ] Parser: AST built (4 top-level statements, 30 nodes allocated)
+[02:32:17] [INFO ] Semantic: starting analysis pass
+[02:32:17] [INFO ]   Declared variable 'xNotAus' → INPUT (BOOL)
+[02:32:17] [INFO ]   Declared variable 'xFreigabe' → INPUT (BOOL)
+[02:32:17] [INFO ]   Declared variable 'rDruckSensor_B47' → INPUT (REAL)
+[02:32:17] [INFO ]   Declared variable 'qHauptantrieb_M1' → OUTPUT (BOOL) [@CRITICAL]
+[02:32:17] [INFO ]   Declared variable 'qPumpe_P3' → OUTPUT (BOOL) [@CRITICAL]
+[02:32:17] [INFO ]   Declared variable 'qVentil_V7' → OUTPUT (BOOL) [@SILx]
+[02:32:17] [INFO ]   Declared variable 'xNotAusRelais' → OUTPUT (BOOL) [@ESTOP]
+[02:32:17] [INFO ]   Declared variable 'rSollwert' → OUTPUT (REAL)
+[02:32:17] [WARN ] Type warning at line 26: comparison variable 'rDruckSensor_B47' is REAL but literal '8' is INT; use a REAL literal such as '8.0'
+[02:32:17] [INFO ] Symbol table: assigned addresses to 8 symbols
+[02:32:17] [INFO ] Semantic: found 8 variables, 0 timers, 0 errors, 1 warnings
+[02:32:17] [INFO ] Safety: starting IEC 61508 analysis pass
+[02:32:17] [INFO ] Safety: analysis complete — SIL 0, score 0/100
+[02:32:17] [INFO ] CodeGen: generating Structured Text for Siemens TIA Portal (S7-1200/1500)
+[02:32:17] [INFO ] CodeGen: output written to '/tmp/out.st' (1975 bytes)
+[02:32:17] [INFO ] Memory: allocated=30 nodes, freed=30 nodes
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+[09:32:26] [ERROR] Security: source hash mismatch for 'security_test.dsl'
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+[09:32:26] [ERROR] Security: refusing to overwrite existing output 'gate_existing.st'
+[09:32:26] [ERROR] CodeGen: failed to write output file 'gate_existing.st'
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+[09:32:26] [ERROR] Failed to read source file 'gate_test.dsl'
+
+--- ATLAS LOG SESSION START: 1785556946 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+[09:33:20] [ERROR] Security: source hash mismatch for 'security_test.dsl'
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+[09:33:20] [ERROR] Security: refusing to overwrite existing output 'gate_existing.st'
+[09:33:20] [ERROR] CodeGen: failed to write output file 'gate_existing.st'
+
+--- ATLAS LOG SESSION START: 1785557000 ---
+[09:33:20] [ERROR] Failed to read source file 'gate_test.dsl'
+
+--- ATLAS LOG SESSION START: 1785557000 ---
